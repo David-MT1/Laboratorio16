@@ -1,0 +1,23 @@
+.oscuro {
+    background-color: #000;
+    color: white;
+}
+/* ejercicio 5*/
+#cuadro {
+    width: 100px;
+    height: 100px;
+    background: dodgerblue;
+    position: relative;
+}
+/*ejercicio 12 */
+#cuadrado {
+    width: 100px;
+    height: 100px;
+    background: rgb(73, 31, 139);
+    position: relative;
+    left: 0;
+    transition: left 1s; 
+}
+.mover {
+    left: 300px; 
+}
